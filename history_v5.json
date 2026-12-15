@@ -1,5 +1,2379 @@
 [
   {
+    "date": "2026-12-15",
+    "market": {
+      "price": 3627.56,
+      "change_pct": -0.14,
+      "volume": 6495.1
+    },
+    "emotion": {
+      "score": 64,
+      "phase": "分歧加大・谨慎",
+      "position": "3-4成",
+      "detail": {
+        "blast_rate": 41.2,
+        "prev_connect_pct": 1.1,
+        "noodle_count": 0,
+        "promotion_rate": 0,
+        "zt_count": 40,
+        "dt_count": 31,
+        "zb_count": 28,
+        "lb_count": 202
+      }
+    },
+    "core": {
+      "blast_rate": 41.2,
+      "prev_connect_pct": 1.1,
+      "noodle_count": 0,
+      "promotion_rate": 0
+    },
+    "ladder": {
+      "max_board": 1,
+      "stocks": [
+        {
+          "code": "300278",
+          "name": "华昌达",
+          "change_pct": 20.06,
+          "board": 1,
+          "turnover": 9.01,
+          "first_time": "",
+          "amount": 5.09,
+          "style": "换手"
+        },
+        {
+          "code": "300258",
+          "name": "精锻科技",
+          "change_pct": 12.65,
+          "board": 1,
+          "turnover": 19.56,
+          "first_time": "",
+          "amount": 12.35,
+          "style": "换手"
+        },
+        {
+          "code": "603316",
+          "name": "诚邦股份",
+          "change_pct": 10.04,
+          "board": 1,
+          "turnover": 15.77,
+          "first_time": "",
+          "amount": 4.81,
+          "style": "换手"
+        },
+        {
+          "code": "600719",
+          "name": "大连热电",
+          "change_pct": 10.03,
+          "board": 1,
+          "turnover": 2.77,
+          "first_time": "",
+          "amount": 0.84,
+          "style": "换手"
+        },
+        {
+          "code": "600658",
+          "name": "电子城",
+          "change_pct": 10.03,
+          "board": 1,
+          "turnover": 10.26,
+          "first_time": "",
+          "amount": 4.62,
+          "style": "换手"
+        },
+        {
+          "code": "603370",
+          "name": "华新精科",
+          "change_pct": 10.02,
+          "board": 1,
+          "turnover": 33.36,
+          "first_time": "",
+          "amount": 10.01,
+          "style": "换手"
+        },
+        {
+          "code": "603203",
+          "name": "快克智能",
+          "change_pct": 10.01,
+          "board": 1,
+          "turnover": 8.51,
+          "first_time": "",
+          "amount": 11.05,
+          "style": "换手"
+        },
+        {
+          "code": "001259",
+          "name": "利仁科技",
+          "change_pct": 10.01,
+          "board": 1,
+          "turnover": 1.3,
+          "first_time": "",
+          "amount": 0.25,
+          "style": "换手"
+        },
+        {
+          "code": "000572",
+          "name": "海马汽车",
+          "change_pct": 10.0,
+          "board": 1,
+          "turnover": 10.46,
+          "first_time": "",
+          "amount": 5.73,
+          "style": "换手"
+        },
+        {
+          "code": "001212",
+          "name": "中旗新材",
+          "change_pct": 10.0,
+          "board": 1,
+          "turnover": 11.25,
+          "first_time": "",
+          "amount": 5.73,
+          "style": "换手"
+        },
+        {
+          "code": "600171",
+          "name": "上海贝岭",
+          "change_pct": 9.99,
+          "board": 1,
+          "turnover": 7.36,
+          "first_time": "",
+          "amount": 12.78,
+          "style": "换手"
+        },
+        {
+          "code": "002364",
+          "name": "中恒电气",
+          "change_pct": 9.98,
+          "board": 1,
+          "turnover": 14.41,
+          "first_time": "",
+          "amount": 20.32,
+          "style": "换手"
+        },
+        {
+          "code": "600712",
+          "name": "南宁百货",
+          "change_pct": 9.96,
+          "board": 1,
+          "turnover": 19.34,
+          "first_time": "",
+          "amount": 5.63,
+          "style": "换手"
+        },
+        {
+          "code": "600376",
+          "name": "首开股份",
+          "change_pct": 9.92,
+          "board": 1,
+          "turnover": 2.62,
+          "first_time": "",
+          "amount": 1.94,
+          "style": "换手"
+        },
+        {
+          "code": "300652",
+          "name": "雷迪克",
+          "change_pct": 9.2,
+          "board": 1,
+          "turnover": 14.61,
+          "first_time": "",
+          "amount": 6.38,
+          "style": "换手"
+        },
+        {
+          "code": "603080",
+          "name": "新疆火炬",
+          "change_pct": 8.58,
+          "board": 1,
+          "turnover": 16.68,
+          "first_time": "",
+          "amount": 6.37,
+          "style": "换手"
+        },
+        {
+          "code": "603129",
+          "name": "春风动力",
+          "change_pct": 7.95,
+          "board": 1,
+          "turnover": 1.77,
+          "first_time": "",
+          "amount": 9.16,
+          "style": "换手"
+        },
+        {
+          "code": "600933",
+          "name": "爱柯迪",
+          "change_pct": 7.91,
+          "board": 1,
+          "turnover": 6.38,
+          "first_time": "",
+          "amount": 10.82,
+          "style": "换手"
+        },
+        {
+          "code": "603088",
+          "name": "宁波精达",
+          "change_pct": 6.77,
+          "board": 1,
+          "turnover": 5.95,
+          "first_time": "",
+          "amount": 2.83,
+          "style": "换手"
+        },
+        {
+          "code": "603809",
+          "name": "豪能股份",
+          "change_pct": 6.38,
+          "board": 1,
+          "turnover": 10.55,
+          "first_time": "",
+          "amount": 9.44,
+          "style": "换手"
+        },
+        {
+          "code": "301529",
+          "name": "福赛科技",
+          "change_pct": 6.33,
+          "board": 1,
+          "turnover": 8.43,
+          "first_time": "",
+          "amount": 10.58,
+          "style": "换手"
+        },
+        {
+          "code": "300969",
+          "name": "恒帅股份",
+          "change_pct": 6.29,
+          "board": 1,
+          "turnover": 6.4,
+          "first_time": "",
+          "amount": 4.98,
+          "style": "换手"
+        },
+        {
+          "code": "002467",
+          "name": "二六三",
+          "change_pct": 6.22,
+          "board": 1,
+          "turnover": 34.01,
+          "first_time": "",
+          "amount": 29.15,
+          "style": "换手"
+        },
+        {
+          "code": "688577",
+          "name": "浙海德曼",
+          "change_pct": 6.17,
+          "board": 1,
+          "turnover": 2.44,
+          "first_time": "",
+          "amount": 1.6,
+          "style": "换手"
+        },
+        {
+          "code": "603179",
+          "name": "新泉股份",
+          "change_pct": 6.15,
+          "board": 1,
+          "turnover": 4.65,
+          "first_time": "",
+          "amount": 16.71,
+          "style": "换手"
+        },
+        {
+          "code": "603915",
+          "name": "国茂股份",
+          "change_pct": 5.97,
+          "board": 1,
+          "turnover": 9.71,
+          "first_time": "",
+          "amount": 11.8,
+          "style": "换手"
+        },
+        {
+          "code": "301125",
+          "name": "腾亚精工",
+          "change_pct": 5.93,
+          "board": 1,
+          "turnover": 5.3,
+          "first_time": "",
+          "amount": 1.5,
+          "style": "换手"
+        },
+        {
+          "code": "000888",
+          "name": "峨眉山Ａ",
+          "change_pct": 5.85,
+          "board": 1,
+          "turnover": 37.07,
+          "first_time": "",
+          "amount": 31.39,
+          "style": "换手"
+        },
+        {
+          "code": "003013",
+          "name": "地铁设计",
+          "change_pct": 5.63,
+          "board": 1,
+          "turnover": 3.88,
+          "first_time": "",
+          "amount": 3.86,
+          "style": "换手"
+        },
+        {
+          "code": "300376",
+          "name": "易事特",
+          "change_pct": 5.0,
+          "board": 1,
+          "turnover": 3.94,
+          "first_time": "",
+          "amount": 3.85,
+          "style": "换手"
+        },
+        {
+          "code": "301327",
+          "name": "华宝新能",
+          "change_pct": 4.97,
+          "board": 1,
+          "turnover": 2.61,
+          "first_time": "",
+          "amount": 1.63,
+          "style": "换手"
+        },
+        {
+          "code": "002895",
+          "name": "川恒股份",
+          "change_pct": 4.13,
+          "board": 1,
+          "turnover": 1.56,
+          "first_time": "",
+          "amount": 3.22,
+          "style": "换手"
+        },
+        {
+          "code": "605599",
+          "name": "菜百股份",
+          "change_pct": 3.97,
+          "board": 1,
+          "turnover": 1.04,
+          "first_time": "",
+          "amount": 1.43,
+          "style": "换手"
+        },
+        {
+          "code": "603699",
+          "name": "纽威股份",
+          "change_pct": 3.88,
+          "board": 1,
+          "turnover": 0.71,
+          "first_time": "",
+          "amount": 2.49,
+          "style": "换手"
+        },
+        {
+          "code": "603608",
+          "name": "天创股份",
+          "change_pct": 3.88,
+          "board": 1,
+          "turnover": 9.75,
+          "first_time": "",
+          "amount": 9.45,
+          "style": "换手"
+        },
+        {
+          "code": "688351",
+          "name": "微电生理",
+          "change_pct": 3.83,
+          "board": 1,
+          "turnover": 1.06,
+          "first_time": "",
+          "amount": 0.96,
+          "style": "换手"
+        },
+        {
+          "code": "301368",
+          "name": "丰立智能",
+          "change_pct": 3.82,
+          "board": 1,
+          "turnover": 12.65,
+          "first_time": "",
+          "amount": 6.15,
+          "style": "换手"
+        },
+        {
+          "code": "688623",
+          "name": "双元科技",
+          "change_pct": 3.53,
+          "board": 1,
+          "turnover": 3.28,
+          "first_time": "",
+          "amount": 1.87,
+          "style": "换手"
+        },
+        {
+          "code": "002718",
+          "name": "友邦吊顶",
+          "change_pct": 3.4,
+          "board": 1,
+          "turnover": 1.86,
+          "first_time": "",
+          "amount": 1.77,
+          "style": "换手"
+        },
+        {
+          "code": "002832",
+          "name": "比音勒芬",
+          "change_pct": 3.37,
+          "board": 1,
+          "turnover": 3.11,
+          "first_time": "",
+          "amount": 3.9,
+          "style": "换手"
+        },
+        {
+          "code": "002825",
+          "name": "纳尔股份",
+          "change_pct": 3.32,
+          "board": 1,
+          "turnover": 5.62,
+          "first_time": "",
+          "amount": 1.5,
+          "style": "换手"
+        },
+        {
+          "code": "002472",
+          "name": "双环传动",
+          "change_pct": 3.15,
+          "board": 1,
+          "turnover": 5.6,
+          "first_time": "",
+          "amount": 18.98,
+          "style": "换手"
+        },
+        {
+          "code": "688169",
+          "name": "石头科技",
+          "change_pct": 3.12,
+          "board": 1,
+          "turnover": 2.99,
+          "first_time": "",
+          "amount": 13.49,
+          "style": "换手"
+        },
+        {
+          "code": "600320",
+          "name": "振华重工",
+          "change_pct": 3.06,
+          "board": 1,
+          "turnover": 2.14,
+          "first_time": "",
+          "amount": 3.35,
+          "style": "换手"
+        },
+        {
+          "code": "603883",
+          "name": "老百姓",
+          "change_pct": 3.03,
+          "board": 1,
+          "turnover": 3.03,
+          "first_time": "",
+          "amount": 3.95,
+          "style": "换手"
+        },
+        {
+          "code": "300979",
+          "name": "华利集团",
+          "change_pct": 3.0,
+          "board": 1,
+          "turnover": 0.34,
+          "first_time": "",
+          "amount": 1.62,
+          "style": "一字"
+        },
+        {
+          "code": "600323",
+          "name": "瀚蓝环境",
+          "change_pct": 2.93,
+          "board": 1,
+          "turnover": 1.13,
+          "first_time": "",
+          "amount": 3.16,
+          "style": "换手"
+        },
+        {
+          "code": "601033",
+          "name": "永兴股份",
+          "change_pct": 2.92,
+          "board": 1,
+          "turnover": 3.84,
+          "first_time": "",
+          "amount": 1.52,
+          "style": "换手"
+        },
+        {
+          "code": "002293",
+          "name": "罗莱生活",
+          "change_pct": 2.87,
+          "board": 1,
+          "turnover": 2.04,
+          "first_time": "",
+          "amount": 2.42,
+          "style": "换手"
+        },
+        {
+          "code": "688087",
+          "name": "英科再生",
+          "change_pct": 2.79,
+          "board": 1,
+          "turnover": 1.1,
+          "first_time": "",
+          "amount": 0.76,
+          "style": "换手"
+        },
+        {
+          "code": "603998",
+          "name": "方盛制药",
+          "change_pct": 2.75,
+          "board": 1,
+          "turnover": 6.1,
+          "first_time": "",
+          "amount": 3.2,
+          "style": "换手"
+        },
+        {
+          "code": "605011",
+          "name": "杭州热电",
+          "change_pct": 2.68,
+          "board": 1,
+          "turnover": 9.88,
+          "first_time": "",
+          "amount": 7.41,
+          "style": "换手"
+        },
+        {
+          "code": "603855",
+          "name": "华荣股份",
+          "change_pct": 2.67,
+          "board": 1,
+          "turnover": 1.94,
+          "first_time": "",
+          "amount": 1.28,
+          "style": "换手"
+        },
+        {
+          "code": "601928",
+          "name": "凤凰传媒",
+          "change_pct": 2.67,
+          "board": 1,
+          "turnover": 1.13,
+          "first_time": "",
+          "amount": 2.89,
+          "style": "换手"
+        },
+        {
+          "code": "300628",
+          "name": "亿联网络",
+          "change_pct": 2.6,
+          "board": 1,
+          "turnover": 1.79,
+          "first_time": "",
+          "amount": 5.67,
+          "style": "换手"
+        },
+        {
+          "code": "688100",
+          "name": "威胜信息",
+          "change_pct": 2.56,
+          "board": 1,
+          "turnover": 0.89,
+          "first_time": "",
+          "amount": 1.33,
+          "style": "换手"
+        },
+        {
+          "code": "000030",
+          "name": "富奥股份",
+          "change_pct": 2.55,
+          "board": 1,
+          "turnover": 4.05,
+          "first_time": "",
+          "amount": 2.7,
+          "style": "换手"
+        },
+        {
+          "code": "001965",
+          "name": "招商公路",
+          "change_pct": 2.5,
+          "board": 1,
+          "turnover": 0.25,
+          "first_time": "",
+          "amount": 1.85,
+          "style": "一字"
+        },
+        {
+          "code": "603816",
+          "name": "顾家家居",
+          "change_pct": 2.47,
+          "board": 1,
+          "turnover": 1.31,
+          "first_time": "",
+          "amount": 3.03,
+          "style": "换手"
+        },
+        {
+          "code": "002727",
+          "name": "一心堂",
+          "change_pct": 2.41,
+          "board": 1,
+          "turnover": 6.62,
+          "first_time": "",
+          "amount": 3.79,
+          "style": "换手"
+        },
+        {
+          "code": "605098",
+          "name": "行动教育",
+          "change_pct": 2.39,
+          "board": 1,
+          "turnover": 1.51,
+          "first_time": "",
+          "amount": 1.1,
+          "style": "换手"
+        },
+        {
+          "code": "601298",
+          "name": "青岛港",
+          "change_pct": 2.39,
+          "board": 1,
+          "turnover": 0.21,
+          "first_time": "",
+          "amount": 1.21,
+          "style": "一字"
+        },
+        {
+          "code": "002588",
+          "name": "史丹利",
+          "change_pct": 2.32,
+          "board": 1,
+          "turnover": 2.1,
+          "first_time": "",
+          "amount": 1.51,
+          "style": "换手"
+        },
+        {
+          "code": "603529",
+          "name": "爱玛科技",
+          "change_pct": 2.3,
+          "board": 1,
+          "turnover": 1.58,
+          "first_time": "",
+          "amount": 3.31,
+          "style": "换手"
+        },
+        {
+          "code": "600797",
+          "name": "浙大网新",
+          "change_pct": 2.24,
+          "board": 1,
+          "turnover": 43.0,
+          "first_time": "",
+          "amount": 42.48,
+          "style": "换手"
+        },
+        {
+          "code": "600729",
+          "name": "重百集团",
+          "change_pct": 2.11,
+          "board": 1,
+          "turnover": 5.57,
+          "first_time": "",
+          "amount": 2.23,
+          "style": "换手"
+        },
+        {
+          "code": "300012",
+          "name": "华测检测",
+          "change_pct": 2.07,
+          "board": 1,
+          "turnover": 1.97,
+          "first_time": "",
+          "amount": 4.72,
+          "style": "换手"
+        },
+        {
+          "code": "603766",
+          "name": "隆鑫通用",
+          "change_pct": 1.99,
+          "board": 1,
+          "turnover": 1.21,
+          "first_time": "",
+          "amount": 4.45,
+          "style": "换手"
+        },
+        {
+          "code": "600710",
+          "name": "苏美达",
+          "change_pct": 1.89,
+          "board": 1,
+          "turnover": 0.76,
+          "first_time": "",
+          "amount": 1.22,
+          "style": "换手"
+        },
+        {
+          "code": "600422",
+          "name": "昆药集团",
+          "change_pct": 1.81,
+          "board": 1,
+          "turnover": 3.62,
+          "first_time": "",
+          "amount": 2.49,
+          "style": "换手"
+        },
+        {
+          "code": "002014",
+          "name": "永新股份",
+          "change_pct": 1.79,
+          "board": 1,
+          "turnover": 1.02,
+          "first_time": "",
+          "amount": 0.81,
+          "style": "换手"
+        },
+        {
+          "code": "600335",
+          "name": "国机汽车",
+          "change_pct": 1.73,
+          "board": 1,
+          "turnover": 1.63,
+          "first_time": "",
+          "amount": 1.27,
+          "style": "换手"
+        },
+        {
+          "code": "601098",
+          "name": "中南传媒",
+          "change_pct": 1.71,
+          "board": 1,
+          "turnover": 1.07,
+          "first_time": "",
+          "amount": 2.29,
+          "style": "换手"
+        },
+        {
+          "code": "002603",
+          "name": "以岭药业",
+          "change_pct": 1.63,
+          "board": 1,
+          "turnover": 2.71,
+          "first_time": "",
+          "amount": 6.09,
+          "style": "换手"
+        },
+        {
+          "code": "603889",
+          "name": "新澳股份",
+          "change_pct": 1.61,
+          "board": 1,
+          "turnover": 2.77,
+          "first_time": "",
+          "amount": 1.98,
+          "style": "换手"
+        },
+        {
+          "code": "603233",
+          "name": "大参林",
+          "change_pct": 1.57,
+          "board": 1,
+          "turnover": 0.96,
+          "first_time": "",
+          "amount": 2.72,
+          "style": "换手"
+        },
+        {
+          "code": "603112",
+          "name": "华翔股份",
+          "change_pct": 1.56,
+          "board": 1,
+          "turnover": 8.31,
+          "first_time": "",
+          "amount": 10.29,
+          "style": "换手"
+        },
+        {
+          "code": "600025",
+          "name": "华能水电",
+          "change_pct": 1.56,
+          "board": 1,
+          "turnover": 0.19,
+          "first_time": "",
+          "amount": 4.28,
+          "style": "一字"
+        },
+        {
+          "code": "600060",
+          "name": "海信视像",
+          "change_pct": 1.53,
+          "board": 1,
+          "turnover": 1.11,
+          "first_time": "",
+          "amount": 4.44,
+          "style": "换手"
+        },
+        {
+          "code": "600066",
+          "name": "宇通客车",
+          "change_pct": 1.51,
+          "board": 1,
+          "turnover": 0.82,
+          "first_time": "",
+          "amount": 5.89,
+          "style": "换手"
+        },
+        {
+          "code": "601816",
+          "name": "京沪高铁",
+          "change_pct": 1.5,
+          "board": 1,
+          "turnover": 0.29,
+          "first_time": "",
+          "amount": 7.61,
+          "style": "一字"
+        },
+        {
+          "code": "002415",
+          "name": "海康威视",
+          "change_pct": 1.44,
+          "board": 1,
+          "turnover": 0.53,
+          "first_time": "",
+          "amount": 17.07,
+          "style": "换手"
+        },
+        {
+          "code": "301446",
+          "name": "福事特",
+          "change_pct": 1.25,
+          "board": 1,
+          "turnover": 4.12,
+          "first_time": "",
+          "amount": 0.64,
+          "style": "换手"
+        },
+        {
+          "code": "688475",
+          "name": "萤石网络",
+          "change_pct": 1.23,
+          "board": 1,
+          "turnover": 0.88,
+          "first_time": "",
+          "amount": 2.21,
+          "style": "换手"
+        },
+        {
+          "code": "601886",
+          "name": "江河集团",
+          "change_pct": 1.21,
+          "board": 1,
+          "turnover": 1.32,
+          "first_time": "",
+          "amount": 2.36,
+          "style": "换手"
+        },
+        {
+          "code": "000598",
+          "name": "兴蓉环境",
+          "change_pct": 1.19,
+          "board": 1,
+          "turnover": 0.89,
+          "first_time": "",
+          "amount": 2.04,
+          "style": "换手"
+        },
+        {
+          "code": "600901",
+          "name": "江苏金租",
+          "change_pct": 1.13,
+          "board": 1,
+          "turnover": 0.83,
+          "first_time": "",
+          "amount": 3.89,
+          "style": "换手"
+        },
+        {
+          "code": "600285",
+          "name": "羚锐制药",
+          "change_pct": 1.12,
+          "board": 1,
+          "turnover": 2.35,
+          "first_time": "",
+          "amount": 3.63,
+          "style": "换手"
+        },
+        {
+          "code": "301225",
+          "name": "恒勃股份",
+          "change_pct": 1.08,
+          "board": 1,
+          "turnover": 8.78,
+          "first_time": "",
+          "amount": 3.13,
+          "style": "换手"
+        },
+        {
+          "code": "601139",
+          "name": "深圳燃气",
+          "change_pct": 1.07,
+          "board": 1,
+          "turnover": 0.88,
+          "first_time": "",
+          "amount": 1.68,
+          "style": "换手"
+        },
+        {
+          "code": "601083",
+          "name": "锦江航运",
+          "change_pct": 1.07,
+          "board": 1,
+          "turnover": 4.04,
+          "first_time": "",
+          "amount": 1.18,
+          "style": "换手"
+        },
+        {
+          "code": "603365",
+          "name": "水星家纺",
+          "change_pct": 1.05,
+          "board": 1,
+          "turnover": 1.05,
+          "first_time": "",
+          "amount": 0.48,
+          "style": "换手"
+        },
+        {
+          "code": "688334",
+          "name": "西高院",
+          "change_pct": 1.05,
+          "board": 1,
+          "turnover": 1.11,
+          "first_time": "",
+          "amount": 0.67,
+          "style": "换手"
+        },
+        {
+          "code": "600177",
+          "name": "雅戈尔",
+          "change_pct": 1.02,
+          "board": 1,
+          "turnover": 1.12,
+          "first_time": "",
+          "amount": 4.98,
+          "style": "换手"
+        },
+        {
+          "code": "000423",
+          "name": "东阿阿胶",
+          "change_pct": 1.01,
+          "board": 1,
+          "turnover": 1.2,
+          "first_time": "",
+          "amount": 4.24,
+          "style": "换手"
+        },
+        {
+          "code": "000726",
+          "name": "鲁  泰Ａ",
+          "change_pct": 0.98,
+          "board": 1,
+          "turnover": 2.22,
+          "first_time": "",
+          "amount": 0.82,
+          "style": "换手"
+        },
+        {
+          "code": "000333",
+          "name": "美的集团",
+          "change_pct": 0.93,
+          "board": 1,
+          "turnover": 0.47,
+          "first_time": "",
+          "amount": 30.08,
+          "style": "一字"
+        },
+        {
+          "code": "002668",
+          "name": "TCL智家",
+          "change_pct": 0.89,
+          "board": 1,
+          "turnover": 1.35,
+          "first_time": "",
+          "amount": 1.5,
+          "style": "换手"
+        },
+        {
+          "code": "603667",
+          "name": "五洲新春",
+          "change_pct": 0.88,
+          "board": 1,
+          "turnover": 23.2,
+          "first_time": "",
+          "amount": 56.89,
+          "style": "换手"
+        },
+        {
+          "code": "002299",
+          "name": "圣农发展",
+          "change_pct": 0.88,
+          "board": 1,
+          "turnover": 0.91,
+          "first_time": "",
+          "amount": 1.91,
+          "style": "换手"
+        },
+        {
+          "code": "002884",
+          "name": "凌霄泵业",
+          "change_pct": 0.87,
+          "board": 1,
+          "turnover": 1.65,
+          "first_time": "",
+          "amount": 0.79,
+          "style": "换手"
+        },
+        {
+          "code": "301061",
+          "name": "匠心家居",
+          "change_pct": 0.78,
+          "board": 1,
+          "turnover": 2.43,
+          "first_time": "",
+          "amount": 2.5,
+          "style": "换手"
+        },
+        {
+          "code": "300181",
+          "name": "佐力药业",
+          "change_pct": 0.76,
+          "board": 1,
+          "turnover": 3.49,
+          "first_time": "",
+          "amount": 2.8,
+          "style": "换手"
+        },
+        {
+          "code": "600801",
+          "name": "华新建材",
+          "change_pct": 0.74,
+          "board": 1,
+          "turnover": 0.63,
+          "first_time": "",
+          "amount": 2.34,
+          "style": "换手"
+        },
+        {
+          "code": "601339",
+          "name": "百隆东方",
+          "change_pct": 0.74,
+          "board": 1,
+          "turnover": 1.11,
+          "first_time": "",
+          "amount": 1.38,
+          "style": "换手"
+        },
+        {
+          "code": "601766",
+          "name": "中国中车",
+          "change_pct": 0.73,
+          "board": 1,
+          "turnover": 0.49,
+          "first_time": "",
+          "amount": 8.25,
+          "style": "一字"
+        },
+        {
+          "code": "002690",
+          "name": "美亚光电",
+          "change_pct": 0.72,
+          "board": 1,
+          "turnover": 1.49,
+          "first_time": "",
+          "amount": 1.25,
+          "style": "换手"
+        },
+        {
+          "code": "600511",
+          "name": "国药股份",
+          "change_pct": 0.71,
+          "board": 1,
+          "turnover": 1.06,
+          "first_time": "",
+          "amount": 1.75,
+          "style": "换手"
+        },
+        {
+          "code": "600398",
+          "name": "海澜之家",
+          "change_pct": 0.7,
+          "board": 1,
+          "turnover": 1.14,
+          "first_time": "",
+          "amount": 3.94,
+          "style": "换手"
+        },
+        {
+          "code": "001221",
+          "name": "悍高集团",
+          "change_pct": 0.7,
+          "board": 1,
+          "turnover": 7.92,
+          "first_time": "",
+          "amount": 2.71,
+          "style": "换手"
+        },
+        {
+          "code": "002984",
+          "name": "森麒麟",
+          "change_pct": 0.61,
+          "board": 1,
+          "turnover": 3.2,
+          "first_time": "",
+          "amount": 3.38,
+          "style": "换手"
+        },
+        {
+          "code": "600642",
+          "name": "申能股份",
+          "change_pct": 0.6,
+          "board": 1,
+          "turnover": 0.52,
+          "first_time": "",
+          "amount": 2.54,
+          "style": "换手"
+        },
+        {
+          "code": "000902",
+          "name": "新洋丰",
+          "change_pct": 0.59,
+          "board": 1,
+          "turnover": 1.13,
+          "first_time": "",
+          "amount": 1.99,
+          "style": "换手"
+        },
+        {
+          "code": "603100",
+          "name": "川仪股份",
+          "change_pct": 0.58,
+          "board": 1,
+          "turnover": 0.65,
+          "first_time": "",
+          "amount": 0.63,
+          "style": "换手"
+        },
+        {
+          "code": "603317",
+          "name": "天味食品",
+          "change_pct": 0.5,
+          "board": 1,
+          "turnover": 1.4,
+          "first_time": "",
+          "amount": 2.4,
+          "style": "换手"
+        },
+        {
+          "code": "000429",
+          "name": "粤高速Ａ",
+          "change_pct": 0.49,
+          "board": 1,
+          "turnover": 0.65,
+          "first_time": "",
+          "amount": 1.22,
+          "style": "换手"
+        },
+        {
+          "code": "000039",
+          "name": "中集集团",
+          "change_pct": 0.48,
+          "board": 1,
+          "turnover": 1.19,
+          "first_time": "",
+          "amount": 2.83,
+          "style": "换手"
+        },
+        {
+          "code": "002701",
+          "name": "奥瑞金",
+          "change_pct": 0.45,
+          "board": 1,
+          "turnover": 1.06,
+          "first_time": "",
+          "amount": 1.2,
+          "style": "换手"
+        },
+        {
+          "code": "600583",
+          "name": "海油工程",
+          "change_pct": 0.41,
+          "board": 1,
+          "turnover": 1.08,
+          "first_time": "",
+          "amount": 3.56,
+          "style": "换手"
+        },
+        {
+          "code": "600887",
+          "name": "伊利股份",
+          "change_pct": 0.4,
+          "board": 1,
+          "turnover": 0.96,
+          "first_time": "",
+          "amount": 21.18,
+          "style": "换手"
+        },
+        {
+          "code": "300760",
+          "name": "迈瑞医疗",
+          "change_pct": 0.4,
+          "board": 1,
+          "turnover": 0.61,
+          "first_time": "",
+          "amount": 13.9,
+          "style": "换手"
+        },
+        {
+          "code": "000999",
+          "name": "华润三九",
+          "change_pct": 0.4,
+          "board": 1,
+          "turnover": 1.09,
+          "first_time": "",
+          "amount": 5.07,
+          "style": "换手"
+        },
+        {
+          "code": "603689",
+          "name": "皖天然气",
+          "change_pct": 0.38,
+          "board": 1,
+          "turnover": 1.28,
+          "first_time": "",
+          "amount": 0.53,
+          "style": "换手"
+        },
+        {
+          "code": "603279",
+          "name": "景津装备",
+          "change_pct": 0.37,
+          "board": 1,
+          "turnover": 1.52,
+          "first_time": "",
+          "amount": 1.2,
+          "style": "换手"
+        },
+        {
+          "code": "002372",
+          "name": "伟星新材",
+          "change_pct": 0.34,
+          "board": 1,
+          "turnover": 1.56,
+          "first_time": "",
+          "amount": 2.07,
+          "style": "换手"
+        },
+        {
+          "code": "000538",
+          "name": "云南白药",
+          "change_pct": 0.27,
+          "board": 1,
+          "turnover": 0.69,
+          "first_time": "",
+          "amount": 7.27,
+          "style": "换手"
+        },
+        {
+          "code": "600690",
+          "name": "海尔智家",
+          "change_pct": 0.25,
+          "board": 1,
+          "turnover": 0.84,
+          "first_time": "",
+          "amount": 12.4,
+          "style": "换手"
+        },
+        {
+          "code": "600125",
+          "name": "铁龙物流",
+          "change_pct": 0.18,
+          "board": 1,
+          "turnover": 0.96,
+          "first_time": "",
+          "amount": 0.69,
+          "style": "换手"
+        },
+        {
+          "code": "002027",
+          "name": "分众传媒",
+          "change_pct": 0.18,
+          "board": 1,
+          "turnover": 1.07,
+          "first_time": "",
+          "amount": 8.79,
+          "style": "换手"
+        },
+        {
+          "code": "603600",
+          "name": "永艺股份",
+          "change_pct": 0.16,
+          "board": 1,
+          "turnover": 1.81,
+          "first_time": "",
+          "amount": 0.74,
+          "style": "换手"
+        },
+        {
+          "code": "603408",
+          "name": "建霖家居",
+          "change_pct": 0.16,
+          "board": 1,
+          "turnover": 0.75,
+          "first_time": "",
+          "amount": 0.43,
+          "style": "换手"
+        },
+        {
+          "code": "002563",
+          "name": "森马服饰",
+          "change_pct": 0.15,
+          "board": 1,
+          "turnover": 1.1,
+          "first_time": "",
+          "amount": 1.62,
+          "style": "换手"
+        },
+        {
+          "code": "002304",
+          "name": "洋河股份",
+          "change_pct": 0.13,
+          "board": 1,
+          "turnover": 1.02,
+          "first_time": "",
+          "amount": 6.18,
+          "style": "换手"
+        },
+        {
+          "code": "300453",
+          "name": "三鑫医疗",
+          "change_pct": 0.1,
+          "board": 1,
+          "turnover": 1.87,
+          "first_time": "",
+          "amount": 0.67,
+          "style": "换手"
+        },
+        {
+          "code": "301578",
+          "name": "辰奕智能",
+          "change_pct": 0.08,
+          "board": 1,
+          "turnover": 21.74,
+          "first_time": "",
+          "amount": 2.47,
+          "style": "换手"
+        },
+        {
+          "code": "600223",
+          "name": "福瑞达",
+          "change_pct": 0.0,
+          "board": 1,
+          "turnover": 10.33,
+          "first_time": "",
+          "amount": 6.8,
+          "style": "换手"
+        },
+        {
+          "code": "601717",
+          "name": "中创智领",
+          "change_pct": 0.0,
+          "board": 1,
+          "turnover": 1.26,
+          "first_time": "",
+          "amount": 3.3,
+          "style": "换手"
+        },
+        {
+          "code": "601968",
+          "name": "宝钢包装",
+          "change_pct": 0.0,
+          "board": 1,
+          "turnover": 0.61,
+          "first_time": "",
+          "amount": 0.36,
+          "style": "换手"
+        },
+        {
+          "code": "600312",
+          "name": "平高电气",
+          "change_pct": -0.04,
+          "board": 1,
+          "turnover": 1.74,
+          "first_time": "",
+          "amount": 5.98,
+          "style": "换手"
+        },
+        {
+          "code": "603587",
+          "name": "地素时尚",
+          "change_pct": -0.06,
+          "board": 1,
+          "turnover": 1.53,
+          "first_time": "",
+          "amount": 1.19,
+          "style": "换手"
+        },
+        {
+          "code": "600535",
+          "name": "天士力",
+          "change_pct": -0.07,
+          "board": 1,
+          "turnover": 0.94,
+          "first_time": "",
+          "amount": 2.14,
+          "style": "换手"
+        },
+        {
+          "code": "002032",
+          "name": "苏 泊 尔",
+          "change_pct": -0.14,
+          "board": 1,
+          "turnover": 0.99,
+          "first_time": "",
+          "amount": 4.6,
+          "style": "换手"
+        },
+        {
+          "code": "600173",
+          "name": "卧龙新能",
+          "change_pct": -0.18,
+          "board": 1,
+          "turnover": 9.84,
+          "first_time": "",
+          "amount": 4.06,
+          "style": "换手"
+        },
+        {
+          "code": "603868",
+          "name": "飞科电器",
+          "change_pct": -0.23,
+          "board": 1,
+          "turnover": 0.45,
+          "first_time": "",
+          "amount": 0.77,
+          "style": "一字"
+        },
+        {
+          "code": "600009",
+          "name": "上海机场",
+          "change_pct": -0.24,
+          "board": 1,
+          "turnover": 0.3,
+          "first_time": "",
+          "amount": 1.89,
+          "style": "一字"
+        },
+        {
+          "code": "600566",
+          "name": "济川药业",
+          "change_pct": -0.27,
+          "board": 1,
+          "turnover": 0.85,
+          "first_time": "",
+          "amount": 2.64,
+          "style": "换手"
+        },
+        {
+          "code": "600993",
+          "name": "马应龙",
+          "change_pct": -0.32,
+          "board": 1,
+          "turnover": 1.32,
+          "first_time": "",
+          "amount": 1.59,
+          "style": "换手"
+        },
+        {
+          "code": "002311",
+          "name": "海大集团",
+          "change_pct": -0.33,
+          "board": 1,
+          "turnover": 0.33,
+          "first_time": "",
+          "amount": 2.75,
+          "style": "一字"
+        },
+        {
+          "code": "600704",
+          "name": "物产中大",
+          "change_pct": -0.38,
+          "board": 1,
+          "turnover": 0.76,
+          "first_time": "",
+          "amount": 2.05,
+          "style": "换手"
+        },
+        {
+          "code": "600380",
+          "name": "健康元",
+          "change_pct": -0.38,
+          "board": 1,
+          "turnover": 0.69,
+          "first_time": "",
+          "amount": 1.32,
+          "style": "换手"
+        },
+        {
+          "code": "603195",
+          "name": "公牛集团",
+          "change_pct": -0.41,
+          "board": 1,
+          "turnover": 0.23,
+          "first_time": "",
+          "amount": 1.78,
+          "style": "一字"
+        },
+        {
+          "code": "601668",
+          "name": "中国建筑",
+          "change_pct": -0.41,
+          "board": 1,
+          "turnover": 0.59,
+          "first_time": "",
+          "amount": 11.87,
+          "style": "换手"
+        },
+        {
+          "code": "603166",
+          "name": "福达股份",
+          "change_pct": -0.53,
+          "board": 1,
+          "turnover": 8.32,
+          "first_time": "",
+          "amount": 7.02,
+          "style": "换手"
+        },
+        {
+          "code": "600987",
+          "name": "航民股份",
+          "change_pct": -0.56,
+          "board": 1,
+          "turnover": 0.71,
+          "first_time": "",
+          "amount": 0.52,
+          "style": "换手"
+        },
+        {
+          "code": "603191",
+          "name": "望变电气",
+          "change_pct": -0.59,
+          "board": 1,
+          "turnover": 23.23,
+          "first_time": "",
+          "amount": 10.91,
+          "style": "换手"
+        },
+        {
+          "code": "002010",
+          "name": "传化智联",
+          "change_pct": -0.63,
+          "board": 1,
+          "turnover": 4.18,
+          "first_time": "",
+          "amount": 5.51,
+          "style": "换手"
+        },
+        {
+          "code": "600396",
+          "name": "华电辽能",
+          "change_pct": -0.69,
+          "board": 1,
+          "turnover": 20.08,
+          "first_time": "",
+          "amount": 30.96,
+          "style": "换手"
+        },
+        {
+          "code": "600004",
+          "name": "白云机场",
+          "change_pct": -0.72,
+          "board": 1,
+          "turnover": 0.75,
+          "first_time": "",
+          "amount": 1.47,
+          "style": "换手"
+        },
+        {
+          "code": "002867",
+          "name": "周大生",
+          "change_pct": -0.74,
+          "board": 1,
+          "turnover": 1.67,
+          "first_time": "",
+          "amount": 2.43,
+          "style": "换手"
+        },
+        {
+          "code": "603737",
+          "name": "三棵树",
+          "change_pct": -0.74,
+          "board": 1,
+          "turnover": 0.66,
+          "first_time": "",
+          "amount": 1.51,
+          "style": "换手"
+        },
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "change_pct": -0.8,
+          "board": 1,
+          "turnover": 38.65,
+          "first_time": "",
+          "amount": 20.37,
+          "style": "换手"
+        },
+        {
+          "code": "600612",
+          "name": "老凤祥",
+          "change_pct": -0.83,
+          "board": 1,
+          "turnover": 0.54,
+          "first_time": "",
+          "amount": 0.6,
+          "style": "换手"
+        },
+        {
+          "code": "603345",
+          "name": "安井食品",
+          "change_pct": -0.84,
+          "board": 1,
+          "turnover": 2.75,
+          "first_time": "",
+          "amount": 7.81,
+          "style": "换手"
+        },
+        {
+          "code": "603288",
+          "name": "海天味业",
+          "change_pct": -0.89,
+          "board": 1,
+          "turnover": 0.25,
+          "first_time": "",
+          "amount": 5.1,
+          "style": "一字"
+        },
+        {
+          "code": "600519",
+          "name": "贵州茅台",
+          "change_pct": -0.96,
+          "board": 1,
+          "turnover": 0.3,
+          "first_time": "",
+          "amount": 56.67,
+          "style": "一字"
+        },
+        {
+          "code": "000895",
+          "name": "双汇发展",
+          "change_pct": -1.0,
+          "board": 1,
+          "turnover": 0.49,
+          "first_time": "",
+          "amount": 4.73,
+          "style": "一字"
+        },
+        {
+          "code": "601669",
+          "name": "中国电建",
+          "change_pct": -1.07,
+          "board": 1,
+          "turnover": 1.48,
+          "first_time": "",
+          "amount": 9.02,
+          "style": "换手"
+        },
+        {
+          "code": "600662",
+          "name": "外服控股",
+          "change_pct": -1.11,
+          "board": 1,
+          "turnover": 1.15,
+          "first_time": "",
+          "amount": 1.17,
+          "style": "换手"
+        },
+        {
+          "code": "601800",
+          "name": "中国交建",
+          "change_pct": -1.22,
+          "board": 1,
+          "turnover": 0.73,
+          "first_time": "",
+          "amount": 5.65,
+          "style": "换手"
+        },
+        {
+          "code": "601888",
+          "name": "中国中免",
+          "change_pct": -1.22,
+          "board": 1,
+          "turnover": 1.65,
+          "first_time": "",
+          "amount": 17.4,
+          "style": "换手"
+        },
+        {
+          "code": "002043",
+          "name": "兔 宝 宝",
+          "change_pct": -1.23,
+          "board": 1,
+          "turnover": 2.01,
+          "first_time": "",
+          "amount": 2.38,
+          "style": "换手"
+        },
+        {
+          "code": "600626",
+          "name": "申达股份",
+          "change_pct": -1.25,
+          "board": 1,
+          "turnover": 1.57,
+          "first_time": "",
+          "amount": 0.82,
+          "style": "换手"
+        },
+        {
+          "code": "601390",
+          "name": "中国中铁",
+          "change_pct": -1.34,
+          "board": 1,
+          "turnover": 0.6,
+          "first_time": "",
+          "amount": 5.45,
+          "style": "换手"
+        },
+        {
+          "code": "601618",
+          "name": "中国中冶",
+          "change_pct": -1.54,
+          "board": 1,
+          "turnover": 0.62,
+          "first_time": "",
+          "amount": 2.87,
+          "style": "换手"
+        },
+        {
+          "code": "605099",
+          "name": "共创草坪",
+          "change_pct": -1.66,
+          "board": 1,
+          "turnover": 1.23,
+          "first_time": "",
+          "amount": 1.56,
+          "style": "换手"
+        },
+        {
+          "code": "688009",
+          "name": "中国通号",
+          "change_pct": -1.7,
+          "board": 1,
+          "turnover": 0.46,
+          "first_time": "",
+          "amount": 2.1,
+          "style": "一字"
+        },
+        {
+          "code": "605108",
+          "name": "同庆楼",
+          "change_pct": -2.19,
+          "board": 1,
+          "turnover": 3.41,
+          "first_time": "",
+          "amount": 1.07,
+          "style": "换手"
+        },
+        {
+          "code": "603360",
+          "name": "百傲化学",
+          "change_pct": -2.46,
+          "board": 1,
+          "turnover": 4.69,
+          "first_time": "",
+          "amount": 3.77,
+          "style": "换手"
+        },
+        {
+          "code": "688126",
+          "name": "沪硅产业",
+          "change_pct": -2.53,
+          "board": 1,
+          "turnover": 2.69,
+          "first_time": "",
+          "amount": 19.78,
+          "style": "换手"
+        },
+        {
+          "code": "002248",
+          "name": "华东数控",
+          "change_pct": -2.73,
+          "board": 1,
+          "turnover": 18.88,
+          "first_time": "",
+          "amount": 5.83,
+          "style": "换手"
+        },
+        {
+          "code": "300977",
+          "name": "深圳瑞捷",
+          "change_pct": -2.76,
+          "board": 1,
+          "turnover": 13.9,
+          "first_time": "",
+          "amount": 2.74,
+          "style": "换手"
+        },
+        {
+          "code": "002786",
+          "name": "银宝山新",
+          "change_pct": -3.38,
+          "board": 1,
+          "turnover": 14.06,
+          "first_time": "",
+          "amount": 4.63,
+          "style": "换手"
+        },
+        {
+          "code": "000812",
+          "name": "陕西金叶",
+          "change_pct": -3.38,
+          "board": 1,
+          "turnover": 14.33,
+          "first_time": "",
+          "amount": 4.34,
+          "style": "换手"
+        },
+        {
+          "code": "600467",
+          "name": "好当家",
+          "change_pct": -3.87,
+          "board": 1,
+          "turnover": 25.72,
+          "first_time": "",
+          "amount": 13.5,
+          "style": "换手"
+        },
+        {
+          "code": "300915",
+          "name": "海融科技",
+          "change_pct": -4.13,
+          "board": 1,
+          "turnover": 6.21,
+          "first_time": "",
+          "amount": 0.86,
+          "style": "换手"
+        },
+        {
+          "code": "003039",
+          "name": "顺控发展",
+          "change_pct": -4.47,
+          "board": 1,
+          "turnover": 4.32,
+          "first_time": "",
+          "amount": 3.32,
+          "style": "换手"
+        },
+        {
+          "code": "301287",
+          "name": "康力源",
+          "change_pct": -4.68,
+          "board": 1,
+          "turnover": 54.13,
+          "first_time": "",
+          "amount": 4.91,
+          "style": "换手"
+        },
+        {
+          "code": "002432",
+          "name": "九安医疗",
+          "change_pct": -6.99,
+          "board": 1,
+          "turnover": 14.25,
+          "first_time": "",
+          "amount": 38.31,
+          "style": "换手"
+        },
+        {
+          "code": "000555",
+          "name": "神州信息",
+          "change_pct": -7.0,
+          "board": 1,
+          "turnover": 23.72,
+          "first_time": "",
+          "amount": 35.36,
+          "style": "换手"
+        },
+        {
+          "code": "600126",
+          "name": "杭钢股份",
+          "change_pct": -8.29,
+          "board": 1,
+          "turnover": 7.18,
+          "first_time": "",
+          "amount": 15.16,
+          "style": "换手"
+        },
+        {
+          "code": "000818",
+          "name": "航锦科技",
+          "change_pct": -9.25,
+          "board": 1,
+          "turnover": 11.09,
+          "first_time": "",
+          "amount": 7.67,
+          "style": "换手"
+        },
+        {
+          "code": "002268",
+          "name": "电科网安",
+          "change_pct": -9.44,
+          "board": 1,
+          "turnover": 18.66,
+          "first_time": "",
+          "amount": 38.25,
+          "style": "换手"
+        },
+        {
+          "code": "000521",
+          "name": "长虹美菱",
+          "change_pct": -9.95,
+          "board": 1,
+          "turnover": 12.51,
+          "first_time": "",
+          "amount": 6.42,
+          "style": "换手"
+        },
+        {
+          "code": "002696",
+          "name": "百洋股份",
+          "change_pct": -9.96,
+          "board": 1,
+          "turnover": 18.04,
+          "first_time": "",
+          "amount": 4.2,
+          "style": "换手"
+        },
+        {
+          "code": "000530",
+          "name": "冰山冷热",
+          "change_pct": -9.97,
+          "board": 1,
+          "turnover": 30.88,
+          "first_time": "",
+          "amount": 23.82,
+          "style": "换手"
+        },
+        {
+          "code": "000409",
+          "name": "云鼎科技",
+          "change_pct": -9.97,
+          "board": 1,
+          "turnover": 11.2,
+          "first_time": "",
+          "amount": 6.85,
+          "style": "换手"
+        },
+        {
+          "code": "000978",
+          "name": "桂林旅游",
+          "change_pct": -9.99,
+          "board": 1,
+          "turnover": 14.76,
+          "first_time": "",
+          "amount": 4.65,
+          "style": "换手"
+        },
+        {
+          "code": "601579",
+          "name": "会稽山",
+          "change_pct": -9.99,
+          "board": 1,
+          "turnover": 7.69,
+          "first_time": "",
+          "amount": 9.6,
+          "style": "换手"
+        },
+        {
+          "code": "001230",
+          "name": "劲旅环境",
+          "change_pct": -9.99,
+          "board": 1,
+          "turnover": 18.31,
+          "first_time": "",
+          "amount": 3.09,
+          "style": "换手"
+        },
+        {
+          "code": "002017",
+          "name": "东信和平",
+          "change_pct": -9.99,
+          "board": 1,
+          "turnover": 5.65,
+          "first_time": "",
+          "amount": 5.27,
+          "style": "换手"
+        },
+        {
+          "code": "605179",
+          "name": "一鸣食品",
+          "change_pct": -10.01,
+          "board": 1,
+          "turnover": 5.9,
+          "first_time": "",
+          "amount": 5.68,
+          "style": "换手"
+        },
+        {
+          "code": "001201",
+          "name": "东瑞股份",
+          "change_pct": -10.01,
+          "board": 1,
+          "turnover": 10.69,
+          "first_time": "",
+          "amount": 4.8,
+          "style": "换手"
+        }
+      ]
+    },
+    "limits": {
+      "total_up": 40,
+      "total_down": 31,
+      "up_20cm": 3,
+      "down_20cm": 0,
+      "up_main_force": 18,
+      "down_high": 10
+    },
+    "sectors": {
+      "top5": [
+        {
+          "name": "电机",
+          "change_pct": 3.42,
+          "count_up": 24,
+          "count_down": 2,
+          "leader": "华阳智能",
+          "leader_pct": 20.01
+        },
+        {
+          "name": "燃气",
+          "change_pct": 2.59,
+          "count_up": 24,
+          "count_down": 3,
+          "leader": "德龙汇能",
+          "leader_pct": 10.02
+        },
+        {
+          "name": "自动化设备",
+          "change_pct": 2.11,
+          "count_up": 81,
+          "count_down": 21,
+          "leader": "华昌达",
+          "leader_pct": 20.06
+        },
+        {
+          "name": "电池",
+          "change_pct": 1.75,
+          "count_up": 88,
+          "count_down": 17,
+          "leader": "尚水智能",
+          "leader_pct": 20.0
+        },
+        {
+          "name": "半导体",
+          "change_pct": 1.74,
+          "count_up": 156,
+          "count_down": 32,
+          "leader": "台基股份",
+          "leader_pct": 10.84
+        }
+      ],
+      "bottom3": [
+        {
+          "name": "饮料制造",
+          "change_pct": -2.59,
+          "count_up": 5,
+          "count_down": 43,
+          "leader": "国旅联合",
+          "leader_pct": 0.83
+        },
+        {
+          "name": "保险",
+          "change_pct": -2.76,
+          "count_up": 0,
+          "count_down": 5,
+          "leader": "新华保险",
+          "leader_pct": -1.22
+        },
+        {
+          "name": "旅游及酒店",
+          "change_pct": -3.21,
+          "count_up": 1,
+          "count_down": 34,
+          "leader": "峨眉山A",
+          "leader_pct": 5.85
+        }
+      ]
+    },
+    "dragon_tiger": [
+      {
+        "code": "000158",
+        "name": "常山北明",
+        "change_pct": -10.01,
+        "buy": 47711.89,
+        "sell": 78607.58,
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "000530",
+        "name": "冰山冷热",
+        "change_pct": -9.97,
+        "buy": 26847.84,
+        "sell": 50249.59,
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "000530",
+        "name": "冰山冷热",
+        "change_pct": -9.97,
+        "buy": 26847.84,
+        "sell": 50249.59,
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "change_pct": -7.0,
+        "buy": 19544.59,
+        "sell": 53954.2,
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "000559",
+        "name": "万向钱潮",
+        "change_pct": 10.01,
+        "buy": 45340.62,
+        "sell": 24796.65,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "000572",
+        "name": "海马汽车",
+        "change_pct": 10.0,
+        "buy": 22351.65,
+        "sell": 11949.4,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "000656",
+        "name": "金科股份",
+        "change_pct": -10.26,
+        "buy": 10868.31,
+        "sell": 23406.93,
+        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "000721",
+        "name": "西安饮食",
+        "change_pct": -0.8,
+        "buy": 23441.19,
+        "sell": 24161.34,
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "000826",
+        "name": "*ST启环",
+        "change_pct": -10.17,
+        "buy": 1653.55,
+        "sell": 2180.79,
+        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "000838",
+        "name": "*ST发展",
+        "change_pct": -10.0,
+        "buy": 35690.32,
+        "sell": 35690.32,
+        "reason": "严重异常期间日收盘价格跌幅偏离值累计达到50%的证券"
+      },
+      {
+        "code": "000888",
+        "name": "峨眉山A",
+        "change_pct": 5.85,
+        "buy": 27066.64,
+        "sell": 45592.9,
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "000888",
+        "name": "峨眉山A",
+        "change_pct": 5.85,
+        "buy": 48912.32,
+        "sell": 48662.89,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "001212",
+        "name": "中旗新材",
+        "change_pct": 10.0,
+        "buy": 15312.81,
+        "sell": 14785.21,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "001259",
+        "name": "利仁科技",
+        "change_pct": 10.01,
+        "buy": 1841.89,
+        "sell": 1165.43,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002031",
+        "name": "巨轮智能",
+        "change_pct": 9.91,
+        "buy": 34701.73,
+        "sell": 5082.11,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002077",
+        "name": "大港股份",
+        "change_pct": 10.01,
+        "buy": 19604.22,
+        "sell": 4695.35,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "change_pct": 1.52,
+        "buy": 30045.65,
+        "sell": 52093.02,
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "change_pct": -9.96,
+        "buy": 12260.95,
+        "sell": 8882.4,
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "change_pct": -10.01,
+        "buy": 49813.49,
+        "sell": 49352.1,
+        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "change_pct": -9.83,
+        "buy": 36233.48,
+        "sell": 29355.8,
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "002281",
+        "name": "光迅科技",
+        "change_pct": 5.02,
+        "buy": 127122.41,
+        "sell": 197431.97,
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "002339",
+        "name": "积成电子",
+        "change_pct": 4.02,
+        "buy": 5062.24,
+        "sell": 5101.52,
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "002364",
+        "name": "中恒电气",
+        "change_pct": 9.98,
+        "buy": 35369.89,
+        "sell": 40088.76,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002364",
+        "name": "中恒电气",
+        "change_pct": 9.98,
+        "buy": 35369.89,
+        "sell": 40297.5,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002467",
+        "name": "二六三",
+        "change_pct": 6.22,
+        "buy": 45687.1,
+        "sell": 23423.75,
+        "reason": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "002482",
+        "name": "广田集团",
+        "change_pct": 3.41,
+        "buy": 3751.81,
+        "sell": 4006.87,
+        "reason": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "002514",
+        "name": "*ST宝馨",
+        "change_pct": -10.16,
+        "buy": 1026.93,
+        "sell": 1870.21,
+        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "change_pct": -9.99,
+        "buy": 17479.51,
+        "sell": 42981.44,
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "change_pct": -10.01,
+        "buy": 9574.33,
+        "sell": 29795.05,
+        "reason": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002855",
+        "name": "捷荣技术",
+        "change_pct": -9.72,
+        "buy": 8605.63,
+        "sell": 7881.17,
+        "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "market": {
       "price": 3632.59,
