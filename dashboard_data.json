@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24 15:02:24",
+  "timestamp": "2026-12-24 22:46:48",
   "date": "2026-12-24",
   "market": {
     "price": 3603.06,
@@ -7,22 +7,22 @@
     "volume": 6441.9
   },
   "emotion": {
-    "score": 90,
-    "phase": "主升浪・强一致",
-    "position": "8-10成",
+    "score": 76,
+    "phase": "震荡偏强・可操作",
+    "position": "5-7成",
     "detail": {
-      "blast_rate": 0.0,
+      "blast_rate": 27.1,
       "prev_connect_pct": 5.1,
       "noodle_count": 0,
       "promotion_rate": 0,
       "zt_count": 62,
-      "dt_count": 0,
-      "zb_count": 0,
+      "dt_count": 14,
+      "zb_count": 23,
       "lb_count": 142
     }
   },
   "core": {
-    "blast_rate": 0.0,
+    "blast_rate": 27.1,
     "prev_connect_pct": 5.1,
     "noodle_count": 0,
     "promotion_rate": 0
@@ -135,7 +135,7 @@
         "name": "伟创电气",
         "change_pct": 12.85,
         "board": 1,
-        "turnover": 7.25,
+        "turnover": 7.24,
         "first_time": "",
         "amount": 7.73,
         "style": "换手"
@@ -1454,51 +1454,51 @@
   },
   "limits": {
     "total_up": 62,
-    "total_down": 0,
+    "total_down": 14,
     "up_20cm": 5,
-    "down_20cm": 0,
+    "down_20cm": 1,
     "up_main_force": 25,
-    "down_high": 0
+    "down_high": 1
   },
   "sectors": {
     "top5": [
       {
         "name": "自动化设备",
-        "change_pct": 2.97,
-        "count_up": 82,
+        "change_pct": 3.0,
+        "count_up": 83,
         "count_down": 18,
         "leader": "绿的谐波",
-        "leader_pct": 13.44
+        "leader_pct": 13.53
       },
       {
         "name": "汽车零部件",
-        "change_pct": 2.65,
-        "count_up": 235,
-        "count_down": 39,
+        "change_pct": 2.68,
+        "count_up": 236,
+        "count_down": 32,
         "leader": "舜宇精工",
         "leader_pct": 28.32
       },
       {
         "name": "医疗服务",
         "change_pct": 2.37,
-        "count_up": 47,
-        "count_down": 8,
+        "count_up": 45,
+        "count_down": 10,
         "leader": "南模生物",
         "leader_pct": 20.01
       },
       {
         "name": "通用设备",
-        "change_pct": 2.31,
-        "count_up": 188,
-        "count_down": 62,
+        "change_pct": 2.35,
+        "count_up": 193,
+        "count_down": 56,
         "leader": "翔楼新材",
         "leader_pct": 20.0
       },
       {
         "name": "软件开发",
-        "change_pct": 2.07,
-        "count_up": 117,
-        "count_down": 21,
+        "change_pct": 2.09,
+        "count_up": 118,
+        "count_down": 20,
         "leader": "思特奇",
         "leader_pct": 11.86
       }
@@ -1533,247 +1533,398 @@
   "north_flow": 0,
   "dragon_tiger": [
     {
-      "code": "000555",
-      "name": "神州信息",
-      "change_pct": 0.69,
-      "buy": 22224.34,
-      "sell": 14773.74,
+      "code": "000010",
+      "name": "*ST美丽",
+      "change_pct": -5.8,
+      "buy": 1247.65,
+      "sell": 2525.77,
       "reason": "日振幅值达到15%的前5只证券"
     },
     {
-      "code": "000572",
-      "name": "海马汽车",
-      "change_pct": -9.86,
-      "buy": 3803.34,
-      "sell": 6108.29,
-      "reason": "日跌幅偏离值达到7%的前5只证券"
-    },
-    {
-      "code": "000586",
-      "name": "汇源通信",
-      "change_pct": -9.96,
-      "buy": 2414.93,
-      "sell": 2810.72,
-      "reason": "日跌幅偏离值达到7%的前5只证券"
-    },
-    {
-      "code": "000795",
-      "name": "英洛华",
-      "change_pct": 10.03,
-      "buy": 34603.79,
-      "sell": 28219.6,
+      "code": "000573",
+      "name": "粤宏远A",
+      "change_pct": 9.04,
+      "buy": 35924.44,
+      "sell": 26615.43,
       "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
     },
     {
-      "code": "000795",
-      "name": "英洛华",
-      "change_pct": 10.03,
-      "buy": 18294.99,
-      "sell": 25386.24,
+      "code": "000573",
+      "name": "粤宏远A",
+      "change_pct": 9.04,
+      "buy": 31352.8,
+      "sell": 19444.46,
+      "reason": "日换手率达到20%的前5只证券"
+    },
+    {
+      "code": "000620",
+      "name": "盈新发展",
+      "change_pct": -9.76,
+      "buy": 1717.03,
+      "sell": 1126.61,
+      "reason": "日跌幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "000700",
+      "name": "模塑科技",
+      "change_pct": 10.0,
+      "buy": 31469.7,
+      "sell": 15311.33,
       "reason": "日涨幅偏离值达到7%的前5只证券"
     },
     {
-      "code": "000826",
-      "name": "*ST启环",
-      "change_pct": -9.38,
-      "buy": 40.2,
-      "sell": 77.18,
+      "code": "000890",
+      "name": "法尔胜",
+      "change_pct": -7.06,
+      "buy": 6181.14,
+      "sell": 5838.2,
       "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
     },
     {
-      "code": "001325",
-      "name": "元创股份",
-      "change_pct": 3.24,
-      "buy": 8176.11,
-      "sell": 7415.7,
-      "reason": "日换手率达到20%的前5只证券"
+      "code": "000926",
+      "name": "福星股份",
+      "change_pct": -9.68,
+      "buy": 54211.46,
+      "sell": 54211.46,
+      "reason": "严重异常期间日收盘价格跌幅偏离值累计达到50%的证券"
+    },
+    {
+      "code": "000926",
+      "name": "福星股份",
+      "change_pct": -9.68,
+      "buy": 640.79,
+      "sell": 1114.94,
+      "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+    },
+    {
+      "code": "000980",
+      "name": "众泰汽车",
+      "change_pct": -9.7,
+      "buy": 2150.81,
+      "sell": 3090.44,
+      "reason": "日跌幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "002005",
+      "name": "德豪润达",
+      "change_pct": 10.09,
+      "buy": 4953.73,
+      "sell": 5227.14,
+      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
     },
     {
       "code": "002017",
       "name": "东信和平",
-      "change_pct": 10.03,
-      "buy": 36967.02,
-      "sell": 18019.8,
+      "change_pct": 10.01,
+      "buy": 57595.25,
+      "sell": 38733.8,
+      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+    },
+    {
+      "code": "002017",
+      "name": "东信和平",
+      "change_pct": 10.01,
+      "buy": 32199.19,
+      "sell": 28677.35,
       "reason": "日涨幅偏离值达到7%的前5只证券"
     },
     {
-      "code": "002045",
-      "name": "国光电器",
-      "change_pct": -9.98,
-      "buy": 21896.54,
-      "sell": 30733.02,
+      "code": "002055",
+      "name": "ST得润",
+      "change_pct": -9.89,
+      "buy": 1682.86,
+      "sell": 2291.69,
       "reason": "日跌幅偏离值达到7%的前5只证券"
     },
     {
       "code": "002086",
       "name": "东方海洋",
-      "change_pct": 10.02,
-      "buy": 106794.52,
-      "sell": 57081.04,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      "change_pct": 9.97,
+      "buy": 57520.47,
+      "sell": 56700.26,
+      "reason": "日换手率达到20%的前5只证券"
     },
     {
       "code": "002086",
       "name": "东方海洋",
-      "change_pct": 10.02,
-      "buy": 71332.43,
-      "sell": 22777.52,
+      "change_pct": 9.97,
+      "buy": 57520.47,
+      "sell": 56700.26,
       "reason": "日涨幅偏离值达到7%的前5只证券"
     },
     {
-      "code": "002101",
-      "name": "广东鸿图",
-      "change_pct": 9.99,
-      "buy": 11792.74,
-      "sell": 5050.24,
+      "code": "002104",
+      "name": "恒宝股份",
+      "change_pct": 10.0,
+      "buy": 18158.67,
+      "sell": 3047.36,
       "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
     },
     {
-      "code": "002197",
-      "name": "证通电子",
-      "change_pct": 9.95,
-      "buy": 38887.42,
-      "sell": 21456.37,
-      "reason": "日涨幅偏离值达到7%的前5只证券"
+      "code": "002146",
+      "name": "荣盛发展",
+      "change_pct": -10.0,
+      "buy": 267.4,
+      "sell": 819.83,
+      "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
     },
     {
       "code": "002197",
       "name": "证通电子",
-      "change_pct": 9.95,
-      "buy": 38887.42,
-      "sell": 21456.37,
+      "change_pct": -0.93,
+      "buy": 15095.23,
+      "sell": 37349.57,
       "reason": "日换手率达到20%的前5只证券"
-    },
-    {
-      "code": "002197",
-      "name": "证通电子",
-      "change_pct": 9.95,
-      "buy": 38887.42,
-      "sell": 21456.37,
-      "reason": "日振幅值达到15%的前5只证券"
     },
     {
       "code": "002242",
       "name": "九阳股份",
-      "change_pct": 10.01,
-      "buy": 69505.58,
-      "sell": 43639.2,
-      "reason": "日涨幅偏离值达到7%的前5只证券"
+      "change_pct": -9.99,
+      "buy": 36004.52,
+      "sell": 112967.36,
+      "reason": "日跌幅偏离值达到7%的前5只证券"
     },
     {
-      "code": "002338",
-      "name": "奥普光电",
-      "change_pct": 9.8,
-      "buy": 45877.93,
-      "sell": 32789.28,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-    },
-    {
-      "code": "002368",
-      "name": "太极股份",
-      "change_pct": 7.56,
-      "buy": 22853.47,
-      "sell": 29268.76,
-      "reason": "日振幅值达到15%的前5只证券"
-    },
-    {
-      "code": "002368",
-      "name": "太极股份",
-      "change_pct": 7.56,
-      "buy": 43196.27,
-      "sell": 40539.87,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      "code": "002269",
+      "name": "美邦服饰",
+      "change_pct": -10.29,
+      "buy": 522.12,
+      "sell": 687.55,
+      "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
     },
     {
       "code": "002467",
       "name": "二六三",
-      "change_pct": -8.77,
-      "buy": 33073.55,
-      "sell": 29390.41,
+      "change_pct": 5.92,
+      "buy": 36655.46,
+      "sell": 32567.81,
       "reason": "日换手率达到20%的前5只证券"
     },
     {
-      "code": "002583",
-      "name": "海能达",
-      "change_pct": 5.81,
-      "buy": 29676.54,
-      "sell": 30691.18,
-      "reason": "日振幅值达到15%的前5只证券"
+      "code": "002472",
+      "name": "双环传动",
+      "change_pct": 9.99,
+      "buy": 45769.13,
+      "sell": 47947.7,
+      "reason": "日涨幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "002528",
+      "name": "*ST英飞",
+      "change_pct": -10.02,
+      "buy": 1515.92,
+      "sell": 3615.43,
+      "reason": "日跌幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "002547",
+      "name": "*ST春兴",
+      "change_pct": 9.87,
+      "buy": 2119.64,
+      "sell": 2289.67,
+      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
     },
     {
       "code": "002642",
       "name": "荣联科技",
-      "change_pct": -2.32,
-      "buy": 36941.44,
-      "sell": 43265.44,
+      "change_pct": 3.96,
+      "buy": 24147.67,
+      "sell": 35589.56,
       "reason": "日换手率达到20%的前5只证券"
-    },
-    {
-      "code": "002642",
-      "name": "荣联科技",
-      "change_pct": -2.32,
-      "buy": 36941.44,
-      "sell": 43265.44,
-      "reason": "日振幅值达到15%的前5只证券"
     },
     {
       "code": "002696",
       "name": "百洋股份",
-      "change_pct": 10.01,
-      "buy": 7320.29,
-      "sell": 6619.04,
-      "reason": "日换手率达到20%的前5只证券"
+      "change_pct": 3.23,
+      "buy": 19247.77,
+      "sell": 21784.21,
+      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
     },
     {
-      "code": "002856",
-      "name": "*ST美芝",
-      "change_pct": 9.99,
-      "buy": 7838.88,
-      "sell": 4208.24,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      "code": "002696",
+      "name": "百洋股份",
+      "change_pct": 3.23,
+      "buy": 7050.01,
+      "sell": 7801.26,
+      "reason": "日振幅值达到15%的前5只证券"
+    },
+    {
+      "code": "002724",
+      "name": "海洋王",
+      "change_pct": 10.0,
+      "buy": 22743.04,
+      "sell": 12210.08,
+      "reason": "日涨幅偏离值达到7%的前5只证券"
+    },
+    {
+      "code": "002724",
+      "name": "海洋王",
+      "change_pct": 10.0,
+      "buy": 22743.04,
+      "sell": 12210.08,
+      "reason": "日振幅值达到15%的前5只证券"
     },
     {
       "code": "002918",
       "name": "蒙娜丽莎",
-      "change_pct": 9.98,
-      "buy": 10720.16,
-      "sell": 10137.28,
-      "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-    },
-    {
-      "code": "002931",
-      "name": "锋龙股份",
-      "change_pct": -10.0,
-      "buy": 22134.46,
-      "sell": 29030.79,
-      "reason": "日跌幅偏离值达到7%的前5只证券"
-    },
-    {
-      "code": "003013",
-      "name": "地铁设计",
-      "change_pct": -10.01,
-      "buy": 23352.78,
-      "sell": 12830.03,
-      "reason": "日跌幅偏离值达到7%的前5只证券"
-    },
-    {
-      "code": "300044",
-      "name": "*ST赛为",
-      "change_pct": -19.12,
-      "buy": 109119.08,
-      "sell": 109119.08,
-      "reason": "严重异常期间日收盘价格跌幅偏离值累计达到50%的证券"
-    },
-    {
-      "code": "300044",
-      "name": "*ST赛为",
-      "change_pct": -19.12,
-      "buy": 1146.36,
-      "sell": 1071.14,
-      "reason": "日跌幅达到15%的前5只证券"
+      "change_pct": -3.79,
+      "buy": 4104.5,
+      "sell": 6228.67,
+      "reason": "日振幅值达到15%的前5只证券"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "金证股份 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "华亚智能 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "乐凯胶片 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "天奥电子 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "科达利 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "舜宇精工 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "晨丰科技 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "万向钱潮 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "继峰股份 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "电科数字 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "中捷资源 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "重庆钢铁 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "云天励飞-U 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "恒锋工具 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "华曙高科 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "blast",
+      "msg": "永新光学 炸板"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "栖霞建设 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "众泰汽车 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "三星新材 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "九阳股份 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "福星股份 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "立航科技 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "中创环保 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "天普股份 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "东华能源 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "美邦服饰 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "盈新发展 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "荣盛发展 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "中公教育 跌停"
+    },
+    {
+      "time": "14:46",
+      "type": "limit_down",
+      "msg": "山鹰国际 跌停"
+    }
+  ],
   "history_emotion": [
     {
       "date": "2026-11-09",
